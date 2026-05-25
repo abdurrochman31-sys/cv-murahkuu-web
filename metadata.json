@@ -1,0 +1,6 @@
+{
+  "name": "cv_murahkuu",
+  "description": "Aplikasi Pembuat CV ATS-Friendly, Surat Lamaran Kerja Formal, dan Penggabungan Berkas Dokumen Lamaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
